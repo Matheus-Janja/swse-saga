@@ -138,7 +138,23 @@ t("Veículos do livro batem com os blocos de estatística", () => {
   let i = 0;
   const { actors, report } = buildVehicles(() => `v${i++}`.padEnd(16, "x"), {});
   assert.deepEqual(report, []);
-  assert.equal(actors.length, 301); // 18 Básico + 9 GaW + 7 GoI + 97 SotG + 25 TUR + 5 Threats + 69 Clone Wars CG + 39 KotOR CG + 32 Force Unleashed CG
+  assert.equal(actors.length, 349); // 18 Básico + 9 GaW + 7 GoI + 97 SotG + 25 TUR + 5 Threats + 69 Clone Wars CG + 39 KotOR CG + 32 Force Unleashed CG + 48 Legacy Era CG
+});
+
+t("Legacy Era Campaign Guide: espécies, classes, árvores, legados, poderes e equipamento", async () => {
+  const { default: lecgNpcs } = await import("./data/lecg/npcs.mjs");
+  assert.equal(lecgNpcs.length, 91);
+  for (const k of ["codru-ji", "klatooinian", "nagai", "weequay", "zeltron", "vahla", "advozse", "sakiyan", "devaronian"]) assert.ok(species.some(s => s.system.key === k), k);
+  for (const k of ["imperial-knight", "shaper"]) assert.ok(classes.some(c => c.system.key === k), k);
+  const cls = key => classes.find(c => c.system.key === key).system;
+  assert.ok(cls("noble").talentTrees.includes("Provocateur"));
+  assert.ok(cls("officer").talentTrees.includes("Fugitive Commander"));
+  assert.ok(cls("soldier").bonusFeats.includes("autofire-sweep"));
+  for (const k of ["attack-combo-melee", "biotech-specialist", "zero-range", "legacy-skywalker"]) assert.ok(feats.some(x => x.system.key === k), k);
+  for (const k of ["ballistakinesis", "combustion", "dark-transfer", "enlighten", "lightning-burst", "prescience", "stagger"]) assert.ok(forcePowers.some(p => p.system.key === k), k);
+  for (const k of ["ward", "cloak-of-shadow", "vahls-flame", "praetoria-ishu", "adrenaline-implant"]) assert.ok(talents.some(t => t.system.key === k), k);
+  for (const k of ["long-handle-lightsaber", "shock-whip", "razor-bug", "arc-9965-blaster-rifle"]) assert.ok(weapons.some(w => w.system.key === k), k);
+  for (const k of ["imperial-knight-armor", "venom-assault-armor"]) assert.ok(armor.some(a => a.system.key === k), k);
 });
 
 t("The Force Unleashed Campaign Guide: espécies, classes, árvores, Unleashed, poderes e equipamento", async () => {

@@ -240,6 +240,35 @@ Conteúdo mecânico dos capítulos 1, 3, 4 e das feras do capítulo 6 (pastas "J
   - naves capitais: Neutron Star, Escort Carrier, Gladiator, Tartan, Venator e Victory I.
 - Fora dos compêndios: as organizações (Cap. 4, regras de pontuação de organização para o Mestre), a aventura e as diretrizes de campanha (Cap. 8) e o Gazetteer (Cap. 9).
 
+### Campaign Guide: Legacy Era
+- **9 espécies**: Codru-Ji, Klatooinian, Nagai, Weequay, Zeltron, Vahla, Advozse, Sakiyan e Devaronian.
+- **2 classes de prestígio**: Imperial Knight e Shaper (yuuzhan vong).
+- **Talentos**:
+  - Árvores novas: Provocateur (Noble), Yuuzhan Vong Biotech (Scoundrel), Versatility (Scout) e Brute Squad (Soldier).
+  - Árvores de prestígio: Force Hunter, Protection, Carbineer, Jedi Refugee, Fugitive Commander, Sith Commander, Knight's Armor, Knight's Resolve, Implant e Shaper.
+  - Talentos novos nas árvores existentes.
+- **Força**:
+  - 9 poderes: ballistakinesis, combustion, dark transfer, detonate, enlighten, lightning burst, obscure, prescience e stagger.
+  - Talentos e 9 técnicas.
+  - As tradições Disciples of Twilight e Ember of Vahl.
+- **19 feats**, incluídos nas listas de feats bônus das classes.
+- **22 destinos de legado** (Skywalker, Solo, Fel, Antilles...) na pasta "Legados" do compêndio de feats.
+- **Equipamento**:
+  - armas: sabre de cabo longo, chicote de choque, tehk'la, carabinas blaster, ARC-9965, razor e thud bugs;
+  - armaduras da Aliança, Venom, Imperial Knight e Knighthunter;
+  - bio-implantes yuuzhan vong e equipamentos;
+  - a doença Vongspawn e as death sticks (pasta Venenos e Doenças);
+  - os modelos Biotech, Living Vehicle e Shaped Beast (pasta "Modelos de Equipamento e Criaturas").
+- **91 PdMs** em seis pastas "Legacy", conferidos com o livro:
+  - droides;
+  - Aliança Galáctica e Jedi: Stazi, Rogue Squadron, Kol Skywalker, Wolf Sazen, Shado Vao;
+  - Império de Krayt: Krayt, Talon, Nihl, Maladi, Wyyrlok, Nyna Calixte, Knighthunters, Joker Squad;
+  - Império de Fel: Roan e Marasiah Fel, Antares Draco, Imperial Knights;
+  - Orla: Cade Skywalker, Jariah Syn, Deliah Blue, Rav, Black Sun, The Wheel;
+  - feras: gundark moldado e vanx.
+- **48 veículos e naves** (o Pellaeon já vinha do Starships of the Galaxy): speeders e airspeeders, caças (X-83 TwinTail, CF9 Crossfire, Predator, Fury), transportes (Mynock, Grinning Liar, Gladius, YX-1980...), naves capitais (Scythe, ShaShore, Imperious) e as estações Golan VIII e The Wheel.
+- Fora dos compêndios: os capítulos de campanha, aventuras e o Gazetteer.
+
 ### Compêndios
 Espécies (21, incluindo Aqualish, Hutt, Neimoidian e Yuuzhan Vong do Cap. 16), classes heroicas, de prestígio e não heroica, 69 feats, todas as árvores de talento do livro básico (classes, Força e prestígio), 16 poderes da Força, técnicas e segredos, armas, armaduras, equipamentos e macros. Erratas oficiais de out/2008 aplicadas.
 
