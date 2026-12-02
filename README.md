@@ -269,6 +269,27 @@ Conteúdo mecânico dos capítulos 1, 3, 4 e das feras do capítulo 6 (pastas "J
 - **48 veículos e naves** (o Pellaeon já vinha do Starships of the Galaxy): speeders e airspeeders, caças (X-83 TwinTail, CF9 Crossfire, Predator, Fury), transportes (Mynock, Grinning Liar, Gladius, YX-1980...), naves capitais (Scythe, ShaShore, Imperious) e as estações Golan VIII e The Wheel.
 - Fora dos compêndios: os capítulos de campanha, aventuras e o Gazetteer.
 
+### Campaign Guide: Rebellion Era
+- **2 classes de prestígio**: Improviser e Pathfinder (com as árvores Procurement, Improviser e Pathfinder).
+- **Talentos**:
+  - Árvores novas: Gambling Leader (Noble), Recklessness (Scoundrel), Unpredictable (Scout), Ambusher (Soldier), Wingman (Ace Pilot) e Rebel Recruiter (Officer).
+  - Talentos novos nas árvores Jedi, Lightsaber Combat e Leadership.
+  - A tradição da Força dos Kilian Rangers.
+- **12 feats** (vários com o Second Wind), incluídos nas listas de feats bônus das classes.
+- **48 feats de espécie** (três para cada espécie clássica, exceto humanos), com a espécie como pré-requisito, na pasta "Feats de Espécie".
+- **46 backgrounds** (evento, ocupação e planeta de origem) como alternativa aos destinos, na pasta "Backgrounds".
+- **Equipamento**:
+  - armas: energy e power lance, gaderffii, siang lance, PLX-2M, lança-torpedos em miniatura, riot gun, SG-4, granadas de concussão e de gás;
+  - armaduras: KZZ dos Espos, manopla de escudo, seatrooper e zero-g;
+  - propulsor aquático, amplificador auditivo, mira computadorizada e o modelo Stygian-Triprismatic Polymer.
+- **55 PdMs** em seis pastas "Rebellion", conferidos com o livro:
+  - droides: FX-7, R4, Treadwell, LOM, BT-16, RHTC-560, Dark Troopers;
+  - Aliança: células rebeldes, Guarda de Honra, SpecForce, Rogue Squadron, Ackbar, Wedge, Tycho, Cracken, Rieekan, Biggs, Wicket, Winter;
+  - Império: Blackhole, novatroopers, seatroopers, spacetroopers, storm commandos, swamptroopers, Trachta, Janek Sunber;
+  - Orla: 4-LOM, IG-88, Dengar, Lobot, Jabba, Bib Fortuna, Consórcio Zann, Espos e o cracian thumper.
+- **57 veículos e naves**: speeders e carros-nuvem, caças (Dunelizard, Kimogila, Krayt, T-wing, TIE Phantom, TIE Aggressor, Missile Boat, Royal Guard), transportes (YV-545, Nova Courier, VT-49 Decimator, X4), naves capitais (Assassin, Imperial II Frigate, Keldabe), tanques e walkers (T4-B, AT-AA, AT-PT, TIE Crawler) e armas fixas (v-150 Planet Defender, DF.9).
+- Fora dos compêndios: o capítulo de campanha (Cap. 5), a organização da Aliança e do Império e as táticas da Cracken's Crew.
+
 ### Compêndios
 Espécies (21, incluindo Aqualish, Hutt, Neimoidian e Yuuzhan Vong do Cap. 16), classes heroicas, de prestígio e não heroica, 69 feats, todas as árvores de talento do livro básico (classes, Força e prestígio), 16 poderes da Força, técnicas e segredos, armas, armaduras, equipamentos e macros. Erratas oficiais de out/2008 aplicadas.
 

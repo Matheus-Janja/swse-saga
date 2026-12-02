@@ -13,7 +13,8 @@ import cwcgVehicles from "./data/cwcg/vehicles.mjs";
 import kotorVehicles from "./data/kotor/vehicles.mjs";
 import tfuVehicles from "./data/tfu/vehicles.mjs";
 import lecgVehicles from "./data/lecg/vehicles.mjs";
-const vehicles = [...coreVehicles, ...gawVehicles, ...goiVehicles, ...sotgVehicles, ...turVehicles, ...totgVehicles, ...cwcgVehicles, ...kotorVehicles, ...tfuVehicles, ...lecgVehicles];
+import rebVehicles from "./data/rebcg/vehicles.mjs";
+const vehicles = [...coreVehicles, ...gawVehicles, ...goiVehicles, ...sotgVehicles, ...turVehicles, ...totgVehicles, ...cwcgVehicles, ...kotorVehicles, ...tfuVehicles, ...lecgVehicles, ...rebVehicles];
 import { ICON } from "./build-packs-icons.mjs";
 
 const TOKEN = { large: 2, huge: 3, gargantuan: 4, colossal: 6, colossalFrigate: 8, colossalCruiser: 10, colossalStation: 12 };

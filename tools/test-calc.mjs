@@ -138,7 +138,25 @@ t("Veículos do livro batem com os blocos de estatística", () => {
   let i = 0;
   const { actors, report } = buildVehicles(() => `v${i++}`.padEnd(16, "x"), {});
   assert.deepEqual(report, []);
-  assert.equal(actors.length, 349); // 18 Básico + 9 GaW + 7 GoI + 97 SotG + 25 TUR + 5 Threats + 69 Clone Wars CG + 39 KotOR CG + 32 Force Unleashed CG + 48 Legacy Era CG
+  assert.equal(actors.length, 406); // 18 Básico + 9 GaW + 7 GoI + 97 SotG + 25 TUR + 5 Threats + 69 Clone Wars CG + 39 KotOR CG + 32 Force Unleashed CG + 48 Legacy Era CG + 57 Rebellion Era CG
+});
+
+t("Rebellion Era Campaign Guide: classes, árvores, feats de espécie, backgrounds e equipamento", async () => {
+  const { default: rebNpcs } = await import("./data/rebcg/npcs.mjs");
+  assert.equal(rebNpcs.length, 55);
+  for (const k of ["improviser", "pathfinder"]) assert.ok(classes.some(c => c.system.key === k), k);
+  const cls = key => classes.find(c => c.system.key === key).system;
+  assert.ok(cls("noble").talentTrees.includes("Gambling Leader"));
+  assert.ok(cls("scout").talentTrees.includes("Unpredictable"));
+  assert.ok(cls("ace-pilot").talentTrees.includes("Wingman"));
+  assert.ok(cls("officer").talentTrees.includes("Rebel Recruiter"));
+  assert.ok(cls("soldier").bonusFeats.includes("rebel-military-training"));
+  for (const k of ["assured-attack", "recovering-surge", "thick-skin", "jedi-heritage", "background-tatooine", "background-scarred"]) assert.ok(feats.some(x => x.system.key === k), k);
+  assert.ok(feats.find(x => x.system.key === "thick-skin").system.prerequisites.species.includes("trandoshan"));
+  for (const k of ["safe-zone", "recruit-enemy", "trick-step", "siang-lance-mastery", "ambush-specialist"]) assert.ok(talents.some(t => t.system.key === k), k);
+  assert.ok(talents.some(t => t.system.tree === "Kilian Ranger" && t.system.category === "forceTalent"));
+  for (const k of ["siang-lance", "plx-2m", "gaderffii", "energy-lance"]) assert.ok(weapons.some(w => w.system.key === k), k);
+  for (const k of ["shield-gauntlet", "zero-gravity-stormtrooper-armor"]) assert.ok(armor.some(a => a.system.key === k), k);
 });
 
 t("Legacy Era Campaign Guide: espécies, classes, árvores, legados, poderes e equipamento", async () => {

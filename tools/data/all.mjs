@@ -75,10 +75,15 @@ import lecgTalents, { CLASS_TREES as LECG_TREES } from "./lecg/talents.mjs";
 import lecgFeats, { CLASS_BONUS_FEATS as LECG_BONUS, legacies as lecgLegacies } from "./lecg/feats.mjs";
 import * as lecgForce from "./lecg/force.mjs";
 import * as lecgGear from "./lecg/gear.mjs";
+// Rebellion Era Campaign Guide
+import rebClasses from "./rebcg/classes.mjs";
+import rebTalents, { CLASS_TREES as REB_TREES } from "./rebcg/talents.mjs";
+import rebFeats, { CLASS_BONUS_FEATS as REB_BONUS, backgrounds as rebBackgrounds } from "./rebcg/feats.mjs";
+import * as rebGear from "./rebcg/gear.mjs";
 export const extraDroidSystems = [...sgdSystems.systems, ...sgdSystems.armor];
 
 export const species = [...coreSpecies, ...gawSpecies, ...goiSpecies, ...jatmSpecies, ...sgdSpecies, ...snvSpecies, ...turSpecies, ...totgSpecies, ...cwcgSpecies, ...kotorSpecies, ...tfuSpecies, ...lecgSpecies];
-export const classes = [...patchClassesJATM(patchClassesGoI(patchCoreClasses(coreClasses))), ...gawClasses, ...snvClasses, ...cwcgClasses, ...kotorClasses, ...tfuClasses, ...lecgClasses].map(c => {
+export const classes = [...patchClassesJATM(patchClassesGoI(patchCoreClasses(coreClasses))), ...gawClasses, ...snvClasses, ...cwcgClasses, ...kotorClasses, ...tfuClasses, ...lecgClasses, ...rebClasses].map(c => {
   const t = SNV_TREES[c.system.key];
   if (t && c.system.source !== "Scum and Villainy") c.system.talentTrees = [...new Set([...c.system.talentTrees, ...t])];
   const s = SOTG_TREES[c.system.key];
@@ -103,16 +108,20 @@ export const classes = [...patchClassesJATM(patchClassesGoI(patchCoreClasses(cor
   if (lt) c.system.talentTrees = [...new Set([...c.system.talentTrees, ...lt])];
   const lb = LECG_BONUS[c.system.key];
   if (lb) c.system.bonusFeats = [...new Set([...c.system.bonusFeats, ...lb])];
+  const rt = REB_TREES[c.system.key];
+  if (rt) c.system.talentTrees = [...new Set([...c.system.talentTrees, ...rt])];
+  const rb = REB_BONUS[c.system.key];
+  if (rb) c.system.bonusFeats = [...new Set([...c.system.bonusFeats, ...rb])];
   const bf = TUR_BONUS[c.system.key];
   if (bf) c.system.bonusFeats = [...new Set([...c.system.bonusFeats, ...bf])];
   return c;
 });
-export const feats = [...coreFeats, ...gawFeats, ...goiFeats, ...jatmFeats, ...sgdFeats, ...snvFeats, ...sotgFeats, ...turFeats, ...totgFeats, ...cwcgFeats, ...kotorFeats, ...tfuFeats, ...lecgFeats, ...lecgLegacies];
-export const talents = [...coreTalents, ...gawTalents, ...goiTalents, ...jatmTalents, ...sgdTalents, ...snvTalents, ...sotgTalents, ...turTalents, ...totgTalents, ...cwcgTalents, ...cwcgForce.talents, ...kotorTalents, ...kotorForce.talents, ...tfuTalents, ...tfuForce.talents, ...lecgTalents, ...lecgForce.talents];
+export const feats = [...coreFeats, ...gawFeats, ...goiFeats, ...jatmFeats, ...sgdFeats, ...snvFeats, ...sotgFeats, ...turFeats, ...totgFeats, ...cwcgFeats, ...kotorFeats, ...tfuFeats, ...lecgFeats, ...lecgLegacies, ...rebFeats, ...rebBackgrounds];
+export const talents = [...coreTalents, ...gawTalents, ...goiTalents, ...jatmTalents, ...sgdTalents, ...snvTalents, ...sotgTalents, ...turTalents, ...totgTalents, ...cwcgTalents, ...cwcgForce.talents, ...kotorTalents, ...kotorForce.talents, ...tfuTalents, ...tfuForce.talents, ...lecgTalents, ...lecgForce.talents, ...rebTalents];
 export const forcePowers = [...corePowers, ...jatmPowers, ...sotgManeuvers, ...cwcgForce.powers, ...kotorForce.powers, ...tfuForce.powers, ...lecgForce.powers];
-export const weapons = [...coreGear.weapons, ...gawGear.weapons, ...goiGear.weapons, ...jatmGear.weapons, ...snvGear.weapons, ...turGear.weapons, ...totgGear.weapons, ...cwcgGear.weapons, ...kotorGear.weapons, ...tfuGear.weapons, ...lecgGear.weapons];
-export const armor = [...coreGear.armor, ...gawGear.armor, ...jatmGear.armor, ...snvGear.armor, ...cwcgGear.armor, ...kotorGear.armor, ...lecgGear.armor];
+export const weapons = [...coreGear.weapons, ...gawGear.weapons, ...goiGear.weapons, ...jatmGear.weapons, ...snvGear.weapons, ...turGear.weapons, ...totgGear.weapons, ...cwcgGear.weapons, ...kotorGear.weapons, ...tfuGear.weapons, ...lecgGear.weapons, ...rebGear.weapons];
+export const armor = [...coreGear.armor, ...gawGear.armor, ...jatmGear.armor, ...snvGear.armor, ...cwcgGear.armor, ...kotorGear.armor, ...lecgGear.armor, ...rebGear.armor];
 export const equipment = [...coreGear.equipment, ...gawGear.equipment, ...gawGear.cybernetics, ...goiGear.equipment, ...goiGear.poisons, ...goiGear.misc,
-  ...jatmGear.equipment, ...jatmGear.poisons, ...jatmGear.crystals, ...jatmGear.accessories, ...snvGear.equipment, ...sotgSystems.systems, ...turGear.equipment, ...totgGear.equipment, ...cwcgGear.equipment, ...kotorGear.equipment, ...kotorGear.templates, ...tfuGear.equipment, ...lecgGear.equipment, ...lecgGear.templates];
+  ...jatmGear.equipment, ...jatmGear.poisons, ...jatmGear.crystals, ...jatmGear.accessories, ...snvGear.equipment, ...sotgSystems.systems, ...turGear.equipment, ...totgGear.equipment, ...cwcgGear.equipment, ...kotorGear.equipment, ...kotorGear.templates, ...tfuGear.equipment, ...lecgGear.equipment, ...lecgGear.templates, ...rebGear.equipment];
 // Armas de nave (Starships of the Galaxy, Tabela 3-5): itens vehicleWeapon para arrastar à ficha de veículos
 export const shipWeapons = [...sotgSystems.shipWeapons, ...totgGear.shipWeapons];
